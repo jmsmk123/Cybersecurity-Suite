@@ -1,22 +1,67 @@
-###Test Test Test###
+import tkinter as tk
+from tkinter import messagebox, ttk
+
 
 tennis_balls = {"Penn": 1, "Wilson": 1, "Dunlop": 4, "Head": 2, "Babolat": 3}
 ski_poles = {"Leki": 3, "Black Diamond": 1, "Komperdell": 2}
 
-if len(tennis_balls) > 0:
-    print("There are tennis balls available.")
 
-if len(tennis_balls) == 0:
-    print("Test Failed, you go home.")
+def add_product_selector(parent, title, inventory):
+    frame = ttk.LabelFrame(parent, text=title, padding=10)
+    frame.pack(fill="x", padx=12, pady=6)
 
-if len(ski_poles) > 0:
-    print("There are ski poles available.")
+    brand = tk.StringVar(value=next(iter(inventory)))
+    quantity = tk.StringVar(value="1")
 
-if len(ski_poles) == 0:
-    print("Leave my store please.")
+    ttk.Label(frame, text="Brand:").grid(row=0, column=0, padx=(0, 6))
+    brand_picker = ttk.Combobox(
+        frame, textvariable=brand, values=list(inventory), state="readonly", width=18
+    )
+    brand_picker.grid(row=0, column=1, padx=(0, 16))
 
-if len(tennis_balls) > 0 and len(ski_poles) > 0:
-    print("Holy Moly Guacomole! We're rich!")
+    ttk.Label(frame, text="Quantity:").grid(row=0, column=2, padx=(0, 6))
+    quantity_picker = ttk.Spinbox(
+        frame,
+        textvariable=quantity,
+        from_=0,
+        to=inventory[brand.get()],
+        state="readonly",
+        width=5,
+    )
+    quantity_picker.grid(row=0, column=3)
 
-print("Tennis balls:", sum(tennis_balls.values()))
-print("Ski poles:", sum(ski_poles.values()))
+    def update_quantity_limit(*_):
+        stock = inventory[brand.get()]
+        quantity_picker.configure(to=stock)
+        if int(quantity.get()) > stock:
+            quantity.set(str(stock))
+
+    brand_picker.bind("<<ComboboxSelected>>", update_quantity_limit)
+    return brand, quantity
+
+
+window = tk.Tk()
+window.title("Choose your gear")
+window.resizable(False, False)
+
+tennis_brand, tennis_quantity = add_product_selector(
+    window, "Tennis balls", tennis_balls
+)
+pole_brand, pole_quantity = add_product_selector(window, "Ski poles", ski_poles)
+
+
+def review_selection():
+    selection = []
+    if int(tennis_quantity.get()) > 0:
+        selection.append(f'{tennis_quantity.get()} {tennis_brand.get()} tennis balls')
+    if int(pole_quantity.get()) > 0:
+        selection.append(f'{pole_quantity.get()} {pole_brand.get()} ski poles')
+
+    if selection:
+        messagebox.showinfo("Your selection", "\n".join(selection))
+    else:
+        messagebox.showinfo("Your selection", "Please choose at least one item.")
+
+
+ttk.Button(window, text="Review selection", command=review_selection).pack(pady=10)
+window.mainloop()
