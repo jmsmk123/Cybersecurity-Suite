@@ -1,0 +1,4 @@
+month,system_scope,reviewer,review_date,alerts_dispositioned,approval_status
+2026-08,ALMS,A. Reviewer,2026-09-03,Yes,Approved
+2026-09,ALMS,B. Reviewer,2026-10-04,Partial,Missing sign-off
+2026-10,ALMS,,2026-11-05,No,Missing sign-off

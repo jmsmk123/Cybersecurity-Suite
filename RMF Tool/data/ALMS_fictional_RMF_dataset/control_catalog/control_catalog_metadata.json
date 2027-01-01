@@ -1,0 +1,7 @@
+{
+  "catalog_name": "ALMS Illustrative Control Subset",
+  "framework": "NIST SP 800-53 Rev. 5",
+  "fictional": true,
+  "scope_note": "20 selected control records for a portfolio demonstration. This is not the official NIST catalog and does not reproduce complete control text.",
+  "authoritative_source": "https://github.com/usnistgov/oscal-content"
+}

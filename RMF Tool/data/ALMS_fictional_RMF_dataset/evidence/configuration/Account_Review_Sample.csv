@@ -1,0 +1,5 @@
+account_id,organizational_unit,last_login,reviewer,disposition,approval
+USR-001,Operations,2026-10-15,Reviewer A,Retain,Approved
+USR-002,Maintenance,2026-08-01,Reviewer A,Disable,Approved
+USR-003,Logistics,,,Pending,Missing
+USR-004,Unlisted unit,2026-09-11,,Pending,Missing

@@ -1,5 +1,5 @@
 #!/bin/sh
-# Start the Trapman honeypot on loopback only.
+# Start Trapman and the local agent recorder. Both stay on this machine.
 set -eu
 ROOT=$(CDPATH= cd -- "$(dirname "$0")" && pwd)
 cd "$ROOT/trapman"
@@ -18,4 +18,9 @@ fi
 
 echo "Maze:      http://127.0.0.1:${TRAP_PORT}"
 echo "Dashboard: http://127.0.0.1:${DASH_PORT}"
-exec node src/main.js
+echo "Dossier:   ${ROOT}/collection/agents.json"
+
+node "$ROOT/collect.js" --watch &
+COLLECTOR=$!
+trap 'kill "$COLLECTOR" 2>/dev/null || true' EXIT INT TERM
+node src/main.js

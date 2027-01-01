@@ -1,0 +1,8 @@
+ALMS INCIDENT RESPONSE PLAN — SYNTHETIC EXCERPT
+Version: 0.9 draft | Owner: Security Operations
+- Security events are triaged by the Security Operations function.
+- System owner is notified of incidents affecting mission availability or data integrity.
+- Evidence is preserved in the approved repository.
+- Lessons learned and corrective actions are tracked to closure.
+
+This is a deliberately abbreviated fictional excerpt for portfolio testing, not an operational response plan.

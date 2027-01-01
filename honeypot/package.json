@@ -1,0 +1,12 @@
+{
+  "name": "honeypot",
+  "private": true,
+  "type": "module",
+  "description": "Records rogue-agent behavior from a Trapman honeypot maze",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "report": "node collect.js",
+    "watch": "node collect.js --watch",
+    "test": "node --test collect.test.js"
+  }
+}

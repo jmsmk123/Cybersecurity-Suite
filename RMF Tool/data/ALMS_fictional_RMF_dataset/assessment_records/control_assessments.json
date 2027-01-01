@@ -1,0 +1,73 @@
+[
+  {
+    "assessment_id": "ASM-001",
+    "control_id": "AC-2",
+    "result": "Other Than Satisfied",
+    "rationale": "Review process is described, but sampled evidence is incomplete and reviewer approval is missing for some accounts.",
+    "evidence_ids": [
+      "EVD-001",
+      "EVD-004"
+    ],
+    "assessor_note": "Policy existence alone does not demonstrate operating effectiveness."
+  },
+  {
+    "assessment_id": "ASM-002",
+    "control_id": "AC-6",
+    "result": "Satisfied - sample scenario",
+    "rationale": "Role matrix and privileged group export align for the sampled population.",
+    "evidence_ids": [
+      "EVD-009"
+    ],
+    "assessor_note": "Limited sample; validate population completeness before relying on result."
+  },
+  {
+    "assessment_id": "ASM-003",
+    "control_id": "CM-6",
+    "result": "Other Than Satisfied",
+    "rationale": "Configuration export includes deviations from the approved baseline without an approved exception.",
+    "evidence_ids": [
+      "EVD-002"
+    ],
+    "assessor_note": "Compare actual settings to approved baseline and confirm asset scope."
+  },
+  {
+    "assessment_id": "ASM-004",
+    "control_id": "SI-2",
+    "result": "Other Than Satisfied",
+    "rationale": "Critical finding remains open with no remediation evidence attached.",
+    "evidence_ids": [
+      "EVD-003"
+    ],
+    "assessor_note": "Validate scanner finding and applicability before finalizing assessment."
+  },
+  {
+    "assessment_id": "ASM-005",
+    "control_id": "IA-2",
+    "result": "Other Than Satisfied",
+    "rationale": "MFA policy excludes a privileged remote access group.",
+    "evidence_ids": [
+      "EVD-005"
+    ],
+    "assessor_note": "Confirm exception authorization and compensating controls, if any."
+  },
+  {
+    "assessment_id": "ASM-006",
+    "control_id": "AU-6",
+    "result": "Other Than Satisfied",
+    "rationale": "Procedure exists but sampled review records do not consistently show sign-off or alert disposition.",
+    "evidence_ids": [
+      "EVD-006"
+    ],
+    "assessor_note": "Request completed review artifacts and verify cadence."
+  },
+  {
+    "assessment_id": "ASM-007",
+    "control_id": "CM-8",
+    "result": "Satisfied - sample scenario",
+    "rationale": "Inventory lists the five in-scope components and assigned owners.",
+    "evidence_ids": [
+      "EVD-010"
+    ],
+    "assessor_note": "Reconcile inventory to discovery and procurement sources."
+  }
+]

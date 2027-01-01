@@ -1,0 +1,26 @@
+[
+  {
+    "vendor_id": "VND-001",
+    "name": "Northstar Systems (fictional)",
+    "product": "Server hardware",
+    "country_of_origin": "United States",
+    "taa_status": "Documentation on file; validation pending",
+    "risk": "Moderate"
+  },
+  {
+    "vendor_id": "VND-002",
+    "name": "BluePeak Software (fictional)",
+    "product": "Endpoint management agent",
+    "country_of_origin": "United States",
+    "taa_status": "Unknown",
+    "risk": "High"
+  },
+  {
+    "vendor_id": "VND-003",
+    "name": "Meridian Network Works (fictional)",
+    "product": "Firewall appliance",
+    "country_of_origin": "United States",
+    "taa_status": "Reviewed; evidence requires refresh",
+    "risk": "Moderate"
+  }
+]

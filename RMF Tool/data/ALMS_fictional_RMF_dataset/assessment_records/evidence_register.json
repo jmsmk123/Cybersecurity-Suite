@@ -1,0 +1,129 @@
+[
+  {
+    "evidence_id": "EVD-001",
+    "filename": "Access_Control_Policy.txt",
+    "type": "Policy",
+    "date": "2026-04-01",
+    "owner": "Identity Team",
+    "supports": [
+      "AC-2",
+      "AC-6"
+    ],
+    "quality": "Current but procedural",
+    "description": "Policy describes account lifecycle and periodic review expectations; it does not prove reviews were completed."
+  },
+  {
+    "evidence_id": "EVD-002",
+    "filename": "Configuration_Baseline_Comparison.csv",
+    "type": "Configuration export",
+    "date": "2026-11-22",
+    "owner": "Infrastructure Team",
+    "supports": [
+      "CM-2",
+      "CM-6"
+    ],
+    "quality": "Adverse / deviation present",
+    "description": "Synthetic baseline comparison showing two deviations on ALMS-001."
+  },
+  {
+    "evidence_id": "EVD-003",
+    "filename": "Vulnerability_Scan.csv",
+    "type": "Vulnerability scan",
+    "date": "2026-12-01",
+    "owner": "Vulnerability Management",
+    "supports": [
+      "RA-5",
+      "SI-2",
+      "RA-7"
+    ],
+    "quality": "Mixed; includes critical finding and coverage gap",
+    "description": "Synthetic scanner output with severity, asset, CVE-like identifiers, and scan scope."
+  },
+  {
+    "evidence_id": "EVD-004",
+    "filename": "Account_Review_Sample.csv",
+    "type": "Operational record",
+    "date": "2026-10-31",
+    "owner": "Identity Team",
+    "supports": [
+      "AC-2"
+    ],
+    "quality": "Incomplete / stale",
+    "description": "Sample account review has missing organizational units and incomplete approvals."
+  },
+  {
+    "evidence_id": "EVD-005",
+    "filename": "MFA_Policy_Export.txt",
+    "type": "Configuration export",
+    "date": "2026-11-25",
+    "owner": "Identity Team",
+    "supports": [
+      "IA-2",
+      "IA-5"
+    ],
+    "quality": "Adverse / exclusion present",
+    "description": "Synthetic identity policy export identifies one excluded privileged group."
+  },
+  {
+    "evidence_id": "EVD-006",
+    "filename": "Audit_Review_Log.csv",
+    "type": "Operational record",
+    "date": "2026-11-28",
+    "owner": "Security Operations",
+    "supports": [
+      "AU-6",
+      "AU-2"
+    ],
+    "quality": "Incomplete sign-off",
+    "description": "Synthetic monthly audit review log; two entries lack reviewer approval or disposition."
+  },
+  {
+    "evidence_id": "EVD-007",
+    "filename": "Supplier_Assurance_Summary.txt",
+    "type": "Supplier record",
+    "date": "2025-09-15",
+    "owner": "Third-Party Risk",
+    "supports": [
+      "SA-12",
+      "SA-9"
+    ],
+    "quality": "Outdated",
+    "description": "Synthetic supplier summary; review date is stale and provenance is unresolved."
+  },
+  {
+    "evidence_id": "EVD-008",
+    "filename": "External_Service_Register.csv",
+    "type": "Inventory",
+    "date": "2026-12-05",
+    "owner": "System Owner",
+    "supports": [
+      "SA-9"
+    ],
+    "quality": "Incomplete",
+    "description": "Synthetic service register with missing internal owner for one service."
+  },
+  {
+    "evidence_id": "EVD-009",
+    "filename": "Privileged_Role_Matrix.csv",
+    "type": "Access matrix",
+    "date": "2026-11-30",
+    "owner": "Identity Team",
+    "supports": [
+      "AC-6"
+    ],
+    "quality": "Sufficient for limited sample",
+    "description": "Synthetic role matrix for a small privileged-access sample."
+  },
+  {
+    "evidence_id": "EVD-010",
+    "filename": "Component_Inventory.csv",
+    "type": "Asset inventory",
+    "date": "2026-12-01",
+    "owner": "Configuration Management",
+    "supports": [
+      "CM-8"
+    ],
+    "quality": "Sufficient for sample only",
+    "description": "Synthetic inventory matching the five listed system components."
+  }
+]

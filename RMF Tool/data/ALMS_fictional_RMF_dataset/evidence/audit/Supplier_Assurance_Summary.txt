@@ -1,0 +1,9 @@
+SUPPLIER ASSURANCE SUMMARY — SYNTHETIC EXAMPLE
+Supplier: BluePeak Software (fictional)
+Product: Endpoint management agent
+Last review: 2025-09-15
+TAA documentation: Not located in current sample package
+Component provenance: Pending
+Security assessment: Historical questionnaire on file; no current reassessment attached
+Risk owner: Not assigned in this sample
+Assessment note: Treat as stale/incomplete evidence, not as proof of supplier noncompliance.

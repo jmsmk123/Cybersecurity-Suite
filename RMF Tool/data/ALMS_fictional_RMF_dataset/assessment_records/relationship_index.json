@@ -1,0 +1,239 @@
+{
+  "assets": [
+    "ALMS-001",
+    "ALMS-002",
+    "ALMS-003",
+    "ALMS-004",
+    "ALMS-005"
+  ],
+  "controls": [
+    "AC-2",
+    "AC-2(3)",
+    "AC-6",
+    "AC-17",
+    "IA-2",
+    "IA-5",
+    "AU-2",
+    "AU-6",
+    "AU-8",
+    "CM-2",
+    "CM-6",
+    "CM-8",
+    "RA-5",
+    "RA-7",
+    "SA-9",
+    "SA-12",
+    "SC-7",
+    "SC-8",
+    "SI-2",
+    "SI-4"
+  ],
+  "findings": [
+    {
+      "finding_id": "FIND-001",
+      "control_id": "AC-2",
+      "poam_id": "POAM-001",
+      "evidence_ids": [
+        "EVD-004"
+      ],
+      "affected_assets": [
+        "ALMS-003",
+        "ALMS-004"
+      ]
+    },
+    {
+      "finding_id": "FIND-002",
+      "control_id": "CM-6",
+      "poam_id": "POAM-002",
+      "evidence_ids": [
+        "EVD-002"
+      ],
+      "affected_assets": [
+        "ALMS-001"
+      ]
+    },
+    {
+      "finding_id": "FIND-003",
+      "control_id": "SI-2",
+      "poam_id": "POAM-003",
+      "evidence_ids": [
+        "EVD-003"
+      ],
+      "affected_assets": [
+        "ALMS-001"
+      ]
+    },
+    {
+      "finding_id": "FIND-004",
+      "control_id": "IA-2",
+      "poam_id": "POAM-004",
+      "evidence_ids": [
+        "EVD-005"
+      ],
+      "affected_assets": [
+        "ALMS-003",
+        "ALMS-004"
+      ]
+    },
+    {
+      "finding_id": "FIND-005",
+      "control_id": "AU-6",
+      "poam_id": "POAM-005",
+      "evidence_ids": [
+        "EVD-006"
+      ],
+      "affected_assets": [
+        "ALMS-001",
+        "ALMS-002",
+        "ALMS-003"
+      ]
+    },
+    {
+      "finding_id": "FIND-006",
+      "control_id": "SA-12",
+      "poam_id": "POAM-006",
+      "evidence_ids": [
+        "EVD-007"
+      ],
+      "affected_assets": [
+        "ALMS-001",
+        "ALMS-004"
+      ]
+    },
+    {
+      "finding_id": "FIND-007",
+      "control_id": "RA-5",
+      "poam_id": "POAM-007",
+      "evidence_ids": [
+        "EVD-003"
+      ],
+      "affected_assets": [
+        "ALMS-004"
+      ]
+    },
+    {
+      "finding_id": "FIND-008",
+      "control_id": "SA-9",
+      "poam_id": "POAM-008",
+      "evidence_ids": [
+        "EVD-008"
+      ],
+      "affected_assets": [
+        "ALMS-005"
+      ]
+    }
+  ],
+  "poams": [
+    {
+      "poam_id": "POAM-001",
+      "finding_id": "FIND-001"
+    },
+    {
+      "poam_id": "POAM-002",
+      "finding_id": "FIND-002"
+    },
+    {
+      "poam_id": "POAM-003",
+      "finding_id": "FIND-003"
+    },
+    {
+      "poam_id": "POAM-004",
+      "finding_id": "FIND-004"
+    },
+    {
+      "poam_id": "POAM-005",
+      "finding_id": "FIND-005"
+    },
+    {
+      "poam_id": "POAM-006",
+      "finding_id": "FIND-006"
+    },
+    {
+      "poam_id": "POAM-007",
+      "finding_id": "FIND-007"
+    },
+    {
+      "poam_id": "POAM-008",
+      "finding_id": "FIND-008"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EVD-001",
+      "filename": "Access_Control_Policy.txt",
+      "supports": [
+        "AC-2",
+        "AC-6"
+      ]
+    },
+    {
+      "evidence_id": "EVD-002",
+      "filename": "Configuration_Baseline_Comparison.csv",
+      "supports": [
+        "CM-2",
+        "CM-6"
+      ]
+    },
+    {
+      "evidence_id": "EVD-003",
+      "filename": "Vulnerability_Scan.csv",
+      "supports": [
+        "RA-5",
+        "SI-2",
+        "RA-7"
+      ]
+    },
+    {
+      "evidence_id": "EVD-004",
+      "filename": "Account_Review_Sample.csv",
+      "supports": [
+        "AC-2"
+      ]
+    },
+    {
+      "evidence_id": "EVD-005",
+      "filename": "MFA_Policy_Export.txt",
+      "supports": [
+        "IA-2",
+        "IA-5"
+      ]
+    },
+    {
+      "evidence_id": "EVD-006",
+      "filename": "Audit_Review_Log.csv",
+      "supports": [
+        "AU-6",
+        "AU-2"
+      ]
+    },
+    {
+      "evidence_id": "EVD-007",
+      "filename": "Supplier_Assurance_Summary.txt",
+      "supports": [
+        "SA-12",
+        "SA-9"
+      ]
+    },
+    {
+      "evidence_id": "EVD-008",
+      "filename": "External_Service_Register.csv",
+      "supports": [
+        "SA-9"
+      ]
+    },
+    {
+      "evidence_id": "EVD-009",
+      "filename": "Privileged_Role_Matrix.csv",
+      "supports": [
+        "AC-6"
+      ]
+    },
+    {
+      "evidence_id": "EVD-010",
+      "filename": "Component_Inventory.csv",
+      "supports": [
+        "CM-8"
+      ]
+    }
+  ]
+}

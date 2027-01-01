@@ -1,0 +1,21 @@
+[
+  {
+    "user_group": "Standard users",
+    "count": 315,
+    "privilege": "Non-privileged",
+    "mfa_required": true
+  },
+  {
+    "user_group": "System administrators",
+    "count": 12,
+    "privilege": "Privileged",
+    "mfa_required": true
+  },
+  {
+    "user_group": "Service accounts",
+    "count": 23,
+    "privilege": "Non-interactive",
+    "mfa_required": false,
+    "note": "Managed identities or compensating controls require validation."
+  }
+]

@@ -1,0 +1,5 @@
+asset_id,setting,approved_value,observed_value,result
+ALMS-001,Local guest account,Disabled,Enabled,Deviation
+ALMS-001,SMBv1,Disabled,Enabled,Deviation
+ALMS-002,SSH root login,Disabled,Disabled,Match
+ALMS-003,Audit policy,Advanced,Advanced,Match

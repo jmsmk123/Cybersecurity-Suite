@@ -1,0 +1,8 @@
+IDENTITY POLICY EXPORT — SYNTHETIC EXAMPLE
+Export date: 2026-11-25
+Policy: ALMS-Privileged-Access-MFA
+Require MFA: Enabled
+Included groups: ALMS-Server-Admins, ALMS-DB-Admins
+Excluded groups: ALMS-Remote-Operations
+Exception approval reference: Not supplied
+Assessment note: The exclusion creates a potential gap for privileged remote access. Confirm membership, access path, and any compensating control before concluding.

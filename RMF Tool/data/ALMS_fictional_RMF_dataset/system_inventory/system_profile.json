@@ -1,0 +1,18 @@
+{
+  "system_id": "ALMS",
+  "system_name": "Aegis Logistics Management System",
+  "fictional": true,
+  "classification": "UNCLASSIFIED - SYNTHETIC TRAINING DATA",
+  "system_owner": "Defense Logistics Operations Office (fictional)",
+  "mission": "Track equipment inventories, maintenance requests, supply requisitions, and asset transfers across authorized facilities.",
+  "deployment": "Private cloud / on-premises hybrid (fictional)",
+  "provisional_impact_level": "MODERATE",
+  "impact_level_note": "Illustrative only; no formal FIPS 199 categorization or authorization decision has been performed.",
+  "framework": "NIST SP 800-53 Rev. 5 (illustrative control subset)",
+  "users": 350,
+  "facilities": 3,
+  "identity": "Active Directory with MFA; enforcement is intentionally incomplete in the sample data.",
+  "database": "PostgreSQL",
+  "authorization_status": "Fictional pre-authorization assessment scenario",
+  "last_updated": "2026-12-15"
+}

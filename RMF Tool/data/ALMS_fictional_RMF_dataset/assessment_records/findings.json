@@ -1,0 +1,143 @@
+[
+  {
+    "finding_id": "FIND-001",
+    "control_id": "AC-2",
+    "title": "Periodic account review not consistently evidenced",
+    "severity": "Moderate",
+    "status": "Open",
+    "description": "The latest account review workbook omits two organizational units and does not document reviewer approval for all sampled accounts.",
+    "affected_assets": [
+      "ALMS-003",
+      "ALMS-004"
+    ],
+    "discovered": "2026-11-20",
+    "due_date": "2027-02-18",
+    "evidence_ids": [
+      "EVD-004"
+    ],
+    "poam_id": "POAM-001"
+  },
+  {
+    "finding_id": "FIND-002",
+    "control_id": "CM-6",
+    "title": "Approved configuration baseline deviation",
+    "severity": "High",
+    "status": "Open",
+    "description": "A production server configuration export contains settings that differ from the approved baseline; documented exception and risk approval are absent.",
+    "affected_assets": [
+      "ALMS-001"
+    ],
+    "discovered": "2026-11-22",
+    "due_date": "2027-01-21",
+    "evidence_ids": [
+      "EVD-002"
+    ],
+    "poam_id": "POAM-002"
+  },
+  {
+    "finding_id": "FIND-003",
+    "control_id": "SI-2",
+    "title": "Critical patch remains outstanding",
+    "severity": "Critical",
+    "status": "Open",
+    "description": "A fictional vulnerability scan reports a critical software flaw on the application server. Remediation or an approved compensating control is not evidenced.",
+    "affected_assets": [
+      "ALMS-001"
+    ],
+    "discovered": "2026-12-01",
+    "due_date": "2027-01-05",
+    "evidence_ids": [
+      "EVD-003"
+    ],
+    "poam_id": "POAM-003"
+  },
+  {
+    "finding_id": "FIND-004",
+    "control_id": "IA-2",
+    "title": "MFA enforcement incomplete for privileged access path",
+    "severity": "High",
+    "status": "Open",
+    "description": "The identity configuration export indicates one privileged remote access group is excluded from the MFA policy.",
+    "affected_assets": [
+      "ALMS-003",
+      "ALMS-004"
+    ],
+    "discovered": "2026-11-25",
+    "due_date": "2027-01-24",
+    "evidence_ids": [
+      "EVD-005"
+    ],
+    "poam_id": "POAM-004"
+  },
+  {
+    "finding_id": "FIND-005",
+    "control_id": "AU-6",
+    "title": "Audit review records lack consistent reviewer sign-off",
+    "severity": "Moderate",
+    "status": "Open",
+    "description": "Audit review procedure exists, but two monthly review records lack documented reviewer sign-off and disposition of alerts.",
+    "affected_assets": [
+      "ALMS-001",
+      "ALMS-002",
+      "ALMS-003"
+    ],
+    "discovered": "2026-11-28",
+    "due_date": "2027-02-26",
+    "evidence_ids": [
+      "EVD-006"
+    ],
+    "poam_id": "POAM-005"
+  },
+  {
+    "finding_id": "FIND-006",
+    "control_id": "SA-12",
+    "title": "Supplier assurance evidence is stale",
+    "severity": "Moderate",
+    "status": "Open",
+    "description": "Supplier security review for the endpoint management agent is older than the fictional review cycle; current component provenance is not established.",
+    "affected_assets": [
+      "ALMS-001",
+      "ALMS-004"
+    ],
+    "discovered": "2026-12-03",
+    "due_date": "2027-03-03",
+    "evidence_ids": [
+      "EVD-007"
+    ],
+    "poam_id": "POAM-006"
+  },
+  {
+    "finding_id": "FIND-007",
+    "control_id": "RA-5",
+    "title": "Scan coverage excludes one administrative subnet",
+    "severity": "Low",
+    "status": "Open",
+    "description": "The scan schedule lists the administrative subnet as excluded; an approved rationale and alternate assessment method are not attached.",
+    "affected_assets": [
+      "ALMS-004"
+    ],
+    "discovered": "2026-12-04",
+    "due_date": "2027-03-04",
+    "evidence_ids": [
+      "EVD-003"
+    ],
+    "poam_id": "POAM-007"
+  },
+  {
+    "finding_id": "FIND-008",
+    "control_id": "SA-9",
+    "title": "External service inventory missing service owner",
+    "severity": "Low",
+    "status": "Open",
+    "description": "One externally provided support service lacks a named internal service owner and documented annual review date.",
+    "affected_assets": [
+      "ALMS-005"
+    ],
+    "discovered": "2026-12-05",
+    "due_date": "2027-03-05",
+    "evidence_ids": [
+      "EVD-008"
+    ],
+    "poam_id": "POAM-008"
+  }
+]

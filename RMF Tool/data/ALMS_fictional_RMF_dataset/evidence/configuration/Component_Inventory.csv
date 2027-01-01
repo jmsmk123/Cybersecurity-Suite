@@ -1,0 +1,6 @@
+asset_id,component,platform,owner,environment
+ALMS-001,Application Web Server,Windows Server 2022,Infrastructure Team,Production
+ALMS-002,Database Server,Ubuntu Server 22.04,Database Team,Production
+ALMS-003,Domain Controller,Windows Server 2022,Identity Team,Production
+ALMS-004,Administrator Workstation,Windows 11,Endpoint Team,Admin
+ALMS-005,Perimeter Firewall,Fictional network appliance,Network Team,Production

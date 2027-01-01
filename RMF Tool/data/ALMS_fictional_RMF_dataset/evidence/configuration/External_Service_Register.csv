@@ -1,0 +1,3 @@
+service_id,service,provider,internal_owner,last_review,status
+EXT-01,Remote support,Northstar Systems,Infrastructure Lead,2026-06-01,Reviewed
+EXT-02,Hosted update repository,BluePeak Software,,,Owner/review missing

@@ -1,0 +1,3 @@
+role,authorized_group,approved_functions,review_status
+Server Admin,ALMS-Server-Admins,Server administration,Reviewed
+Database Admin,ALMS-DB-Admins,Database administration,Reviewed

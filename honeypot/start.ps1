@@ -1,4 +1,4 @@
-# Start the Trapman honeypot on loopback only.
+# Start Trapman and the local agent recorder. Both stay on loopback.
 param(
     [switch]$Token,
     [switch]$WithDns
@@ -28,6 +28,7 @@ if ($Token) {
 
 $dns = $null
 $ruleName = $null
+$collector = $null
 try {
     if ($WithDns) {
         $dns = Start-Process -FilePath "node" -ArgumentList (Join-Path $Root "local-dns.js") -WorkingDirectory $Root -PassThru -WindowStyle Hidden
@@ -48,10 +49,12 @@ try {
 
     Write-Host "Maze:      http://127.0.0.1:$($env:TRAP_PORT)"
     Write-Host "Dashboard: http://127.0.0.1:$($env:DASH_PORT)"
+    Write-Host "Dossier:   $(Join-Path $Root 'collection\agents.json')"
     if (-not $WithDns) {
         Write-Host "Links to *.tarnwick.localhost need .\start.ps1 -WithDns from an elevated shell."
     }
 
+    $collector = Start-Process -FilePath "node" -ArgumentList @((Join-Path $Root "collect.js"), "--watch") -WorkingDirectory $Root -PassThru -WindowStyle Hidden
     node src/main.js
 } finally {
     if ($ruleName) {
@@ -59,5 +62,8 @@ try {
     }
     if ($dns -and -not $dns.HasExited) {
         Stop-Process -Id $dns.Id -Force
+    }
+    if ($collector -and -not $collector.HasExited) {
+        Stop-Process -Id $collector.Id -Force
     }
 }

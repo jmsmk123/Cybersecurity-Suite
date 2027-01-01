@@ -1,0 +1,182 @@
+[
+  {
+    "control_id": "AC-2",
+    "family": "Account Management",
+    "title": "Accounts are managed throughout their lifecycle.",
+    "implementation_status": "Partially Implemented",
+    "associated_finding": "FIND-001",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "AC-2(3)",
+    "family": "Account Management - Disable Accounts",
+    "title": "Disable accounts when defined conditions are met.",
+    "implementation_status": "Partially Implemented",
+    "associated_finding": "FIND-001",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "AC-6",
+    "family": "Least Privilege",
+    "title": "Privileged access is restricted to authorized personnel and functions.",
+    "implementation_status": "Implemented",
+    "associated_finding": "",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "AC-17",
+    "family": "Remote Access",
+    "title": "Remote access is controlled and monitored.",
+    "implementation_status": "Implemented",
+    "associated_finding": "",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "IA-2",
+    "family": "Identification and Authentication (Organizational Users)",
+    "title": "Organizational users are uniquely identified and authenticated.",
+    "implementation_status": "Partially Implemented",
+    "associated_finding": "FIND-004",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "IA-5",
+    "family": "Authenticator Management",
+    "title": "Authenticators are managed in accordance with policy.",
+    "implementation_status": "Implemented",
+    "associated_finding": "",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "AU-2",
+    "family": "Event Logging",
+    "title": "Defined event types are logged.",
+    "implementation_status": "Implemented",
+    "associated_finding": "",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "AU-6",
+    "family": "Audit Record Review, Analysis, and Reporting",
+    "title": "Audit records are reviewed and analyzed for inappropriate or unusual activity.",
+    "implementation_status": "Partially Implemented",
+    "associated_finding": "FIND-005",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "AU-8",
+    "family": "Time Stamps",
+    "title": "System clocks use an authoritative time source.",
+    "implementation_status": "Implemented",
+    "associated_finding": "",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "CM-2",
+    "family": "Baseline Configuration",
+    "title": "A current baseline configuration is established and maintained.",
+    "implementation_status": "Partially Implemented",
+    "associated_finding": "FIND-002",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "CM-6",
+    "family": "Configuration Settings",
+    "title": "Approved security configuration settings are implemented and monitored.",
+    "implementation_status": "Partially Implemented",
+    "associated_finding": "FIND-002",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "CM-8",
+    "family": "System Component Inventory",
+    "title": "System components are inventoried and maintained.",
+    "implementation_status": "Implemented",
+    "associated_finding": "",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "RA-5",
+    "family": "Vulnerability Monitoring and Scanning",
+    "title": "Systems are scanned for vulnerabilities and findings are analyzed.",
+    "implementation_status": "Implemented",
+    "associated_finding": "FIND-003",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "RA-7",
+    "family": "Risk Response",
+    "title": "Risk responses are selected, documented, and tracked.",
+    "implementation_status": "Partially Implemented",
+    "associated_finding": "FIND-003",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "SA-9",
+    "family": "External System Services",
+    "title": "External services are assessed and monitored.",
+    "implementation_status": "Partially Implemented",
+    "associated_finding": "",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "SA-12",
+    "family": "Supply Chain Protection",
+    "title": "Supply chain risks are identified and managed.",
+    "implementation_status": "Partially Implemented",
+    "associated_finding": "",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "SC-7",
+    "family": "Boundary Protection",
+    "title": "External and key internal system boundaries are monitored and controlled.",
+    "implementation_status": "Implemented",
+    "associated_finding": "",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "SC-8",
+    "family": "Transmission Confidentiality and Integrity",
+    "title": "Information in transit is protected.",
+    "implementation_status": "Implemented",
+    "associated_finding": "",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "SI-2",
+    "family": "Flaw Remediation",
+    "title": "System flaws are identified, reported, and corrected.",
+    "implementation_status": "Partially Implemented",
+    "associated_finding": "FIND-003",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  },
+  {
+    "control_id": "SI-4",
+    "family": "System Monitoring",
+    "title": "The system is monitored to detect attacks and indicators of potential attacks.",
+    "implementation_status": "Implemented",
+    "associated_finding": "",
+    "source": "NIST SP 800-53 Rev. 5 control identifier/title paraphrased for synthetic demonstration",
+    "assessment_boundary": "Illustrative sample only; not a complete authoritative control catalog."
+  }
+]

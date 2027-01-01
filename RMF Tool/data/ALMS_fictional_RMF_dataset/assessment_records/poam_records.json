@@ -1,0 +1,186 @@
+[
+  {
+    "poam_id": "POAM-001",
+    "finding_id": "FIND-001",
+    "weakness": "Account review evidence is incomplete.",
+    "resources_required": "Identity team analyst; 12 staff-hours",
+    "milestones": [
+      {
+        "date": "2027-01-15",
+        "task": "Reconcile account population to HR and directory exports"
+      },
+      {
+        "date": "2027-02-01",
+        "task": "Complete review for omitted organizational units"
+      },
+      {
+        "date": "2027-02-18",
+        "task": "Upload approved review record and validate closure"
+      }
+    ],
+    "owner": "Identity Team",
+    "status": "Ongoing",
+    "closure_criteria": "Complete population review, reviewer sign-off, and evidence of disposition for exceptions."
+  },
+  {
+    "poam_id": "POAM-002",
+    "finding_id": "FIND-002",
+    "weakness": "Production configuration differs from approved baseline.",
+    "resources_required": "Windows engineering; 16 staff-hours",
+    "milestones": [
+      {
+        "date": "2027-01-05",
+        "task": "Validate deviation and business impact"
+      },
+      {
+        "date": "2027-01-14",
+        "task": "Apply approved configuration or obtain documented exception"
+      },
+      {
+        "date": "2027-01-21",
+        "task": "Re-scan and attach validation evidence"
+      }
+    ],
+    "owner": "Infrastructure Team",
+    "status": "Ongoing",
+    "closure_criteria": "Baseline alignment demonstrated by validated configuration export, or formally approved exception with compensating controls."
+  },
+  {
+    "poam_id": "POAM-003",
+    "finding_id": "FIND-003",
+    "weakness": "Critical software flaw remains unremediated.",
+    "resources_required": "Application owner and patch team; maintenance window",
+    "milestones": [
+      {
+        "date": "2026-12-20",
+        "task": "Confirm applicability and vendor fix"
+      },
+      {
+        "date": "2026-12-28",
+        "task": "Test patch in staging"
+      },
+      {
+        "date": "2027-01-05",
+        "task": "Deploy patch and provide clean validation scan"
+      }
+    ],
+    "owner": "Vulnerability Management",
+    "status": "Ongoing",
+    "closure_criteria": "Patch deployment evidence and follow-up scan showing finding resolved, or approved risk disposition."
+  },
+  {
+    "poam_id": "POAM-004",
+    "finding_id": "FIND-004",
+    "weakness": "MFA policy does not cover all privileged remote access.",
+    "resources_required": "Identity engineering; 10 staff-hours",
+    "milestones": [
+      {
+        "date": "2027-01-08",
+        "task": "Identify excluded group members and access paths"
+      },
+      {
+        "date": "2027-01-17",
+        "task": "Update policy and test enforcement"
+      },
+      {
+        "date": "2027-01-24",
+        "task": "Attach policy export and successful test evidence"
+      }
+    ],
+    "owner": "Identity Team",
+    "status": "Ongoing",
+    "closure_criteria": "All privileged remote access paths enforce MFA or have documented, approved compensating controls."
+  },
+  {
+    "poam_id": "POAM-005",
+    "finding_id": "FIND-005",
+    "weakness": "Audit review evidence lacks complete sign-off and alert disposition.",
+    "resources_required": "SOC / system owner; 8 staff-hours",
+    "milestones": [
+      {
+        "date": "2027-01-20",
+        "task": "Identify missing monthly records"
+      },
+      {
+        "date": "2027-02-10",
+        "task": "Complete retrospective review and document dispositions"
+      },
+      {
+        "date": "2027-02-26",
+        "task": "Approve updated review evidence"
+      }
+    ],
+    "owner": "Security Operations",
+    "status": "Ongoing",
+    "closure_criteria": "Required review records contain reviewer, date, scope, and alert disposition."
+  },
+  {
+    "poam_id": "POAM-006",
+    "finding_id": "FIND-006",
+    "weakness": "Supplier assurance and provenance evidence is stale.",
+    "resources_required": "Supply chain risk lead; 14 staff-hours",
+    "milestones": [
+      {
+        "date": "2027-01-31",
+        "task": "Request current supplier security and provenance artifacts"
+      },
+      {
+        "date": "2027-02-15",
+        "task": "Evaluate TAA and supply-chain documentation"
+      },
+      {
+        "date": "2027-03-03",
+        "task": "Record risk decision and review date"
+      }
+    ],
+    "owner": "Third-Party Risk",
+    "status": "Ongoing",
+    "closure_criteria": "Current supplier assessment, provenance evidence, TAA review, and documented risk decision."
+  },
+  {
+    "poam_id": "POAM-007",
+    "finding_id": "FIND-007",
+    "weakness": "Vulnerability scanning omits an administrative subnet.",
+    "resources_required": "Vulnerability Management; 6 staff-hours",
+    "milestones": [
+      {
+        "date": "2027-02-01",
+        "task": "Validate subnet scope and operational constraints"
+      },
+      {
+        "date": "2027-02-15",
+        "task": "Add subnet to scan schedule or document alternate method"
+      },
+      {
+        "date": "2027-03-04",
+        "task": "Attach scan coverage report"
+      }
+    ],
+    "owner": "Vulnerability Management",
+    "status": "Ongoing",
+    "closure_criteria": "Coverage report demonstrates scanning or approved alternate assessment for the subnet."
+  },
+  {
+    "poam_id": "POAM-008",
+    "finding_id": "FIND-008",
+    "weakness": "External support service lacks accountable owner and review date.",
+    "resources_required": "System owner; 4 staff-hours",
+    "milestones": [
+      {
+        "date": "2027-02-10",
+        "task": "Confirm service owner and contract relationship"
+      },
+      {
+        "date": "2027-02-20",
+        "task": "Complete service risk review"
+      },
+      {
+        "date": "2027-03-05",
+        "task": "Update service inventory and approval record"
+      }
+    ],
+    "owner": "System Owner",
+    "status": "Ongoing",
+    "closure_criteria": "Service inventory includes owner, scope, risk review, and next review date."
+  }
+]

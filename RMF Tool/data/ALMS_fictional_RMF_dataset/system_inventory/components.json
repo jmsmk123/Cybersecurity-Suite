@@ -1,0 +1,52 @@
+[
+  {
+    "asset_id": "ALMS-001",
+    "name": "Application Web Server",
+    "platform": "Windows Server 2022",
+    "environment": "Production",
+    "function": "Application hosting",
+    "owner": "Infrastructure Team",
+    "criticality": "High",
+    "network_zone": "Application"
+  },
+  {
+    "asset_id": "ALMS-002",
+    "name": "Database Server",
+    "platform": "Ubuntu Server 22.04",
+    "environment": "Production",
+    "function": "PostgreSQL database",
+    "owner": "Database Team",
+    "criticality": "High",
+    "network_zone": "Data"
+  },
+  {
+    "asset_id": "ALMS-003",
+    "name": "Domain Controller",
+    "platform": "Windows Server 2022",
+    "environment": "Production",
+    "function": "Identity and authentication",
+    "owner": "Identity Team",
+    "criticality": "High",
+    "network_zone": "Management"
+  },
+  {
+    "asset_id": "ALMS-004",
+    "name": "Administrator Workstation",
+    "platform": "Windows 11",
+    "environment": "Admin",
+    "function": "Privileged administration",
+    "owner": "Endpoint Team",
+    "criticality": "High",
+    "network_zone": "Management"
+  },
+  {
+    "asset_id": "ALMS-005",
+    "name": "Perimeter Firewall",
+    "platform": "Fictional network appliance",
+    "environment": "Production",
+    "function": "Network boundary protection",
+    "owner": "Network Team",
+    "criticality": "High",
+    "network_zone": "Boundary"
+  }
+]

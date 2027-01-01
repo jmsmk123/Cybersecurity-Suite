@@ -1,0 +1,10 @@
+ALMS ACCESS CONTROL POLICY — SYNTHETIC EXAMPLE
+Version: 1.2 | Effective: 2026-04-01 | Owner: Identity Team
+
+1. Accounts must have an identified sponsor and approved business purpose.
+2. Account owners must review access at least quarterly.
+3. Inactive accounts must be disabled according to the system account lifecycle procedure.
+4. Privileged access must be limited to approved administrative roles.
+5. Review results and exceptions must be retained as evidence.
+
+This policy is fictional. It describes expected process and is not evidence that the process operated effectively. The sample account review evidence is intentionally incomplete.
